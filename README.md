@@ -2,7 +2,7 @@
 
 This repository only hosts release builds of the FlowNudge desktop app for Mac. It contains no source code.
 
-FlowNudge helps you stay focused by noticing when you drift away from your work. Screen analysis runs only on your Mac; screen images and on-screen text are never sent out.
+FlowNudge helps you stay focused by noticing when you drift away from your work. Screen analysis is done by an AI on your Mac, and screen images are never sent off your Mac. What is sent (depending on your settings) is described on the download page and in the Privacy Policy.
 
 ## Download
 
@@ -30,6 +30,8 @@ Builds marked "trial build" have not yet been notarized by Apple. The download p
 # FlowNudge（Mac 版）
 
 このリポジトリは、FlowNudge のデスクトップ版（Mac）の配布用のファイルだけを置く場所です。ソースコードはありません。
+
+画面の解析は、お使いの Mac の中の AI で行い、撮った画面の画像は Mac の外に送りません。設定によって送るものは、ダウンロードページとプライバシーポリシーに書いてあります。公証を受ける前の版（trial build）は、はじめて開くときにシステム設定の「このまま開く」が要ります。
 
 - ダウンロードページ: https://local.flownudge.actra.co.jp/download
 - 最新の版: [FlowNudge-mac.dmg](https://github.com/actra-inc/flownudge-releases/releases/latest/download/FlowNudge-mac.dmg)
